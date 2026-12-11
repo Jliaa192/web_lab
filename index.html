@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа 2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <button id="menu" aria-expanded="false">Меню</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#">О себе</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="content">
+        <div class="content-left">
+            <h1>Это моя первая HTML страница</h1>
+            <h2>О себе</h2>
+            <p>Меня зовут Юля. Родилась в Домино и учусь в Алфее.<br>
+    Люблю изучать магию и путешествовать по волшебным мирам.</p>
+            <h2><p>Какие фильмы мне нравятся</p></h2>
+            <ul>
+                <li>Обсессия</li>
+                <li>Одиссея</li>
+                <li>Гарри Поттер</li>
+                <li>Бегущий в лабиринте</li>
+            </ul>
+            <h2> Музыка мне нравится</h2>
+                <ol>
+                <li>Поп</li>
+                <li>Рейв</li>
+                <li>Классика</li>
+                <li>Рок</li>
+            </ol>
+            <h2>Как связаться со мной</h2>
+            <p><a href = "https://www.sseu.ru" target="_blank" rel="noopener noreferrer">Ссылочка, лол</a></p>
+        </div>
+        <div class="content-right">
+            <img class="profile-photo" src = "https://i.pinimg.com/736x/f0/43/3b/f0433b5dfbf511cf52a1a0ff9dba5bd9.jpg">
+        </div>
+    </div>
+    
+    <div class="center-button">
+        <button id="fstbttn">Нажать</button>
+        <div id="secretBlock" style="display: none;">
+            <p>секретный блок</p>
+        </div>
+    </div>
+   
+    <div class="form-wrapper">
+        <form id="myForm" novalidate>
+            <div>
+                <label>Имя:</label><br>
+                <input type="text" id="nameInput" name="name">
+                <div class="error-text" id="nameError"></div>
+            </div>
+    
+            <div>
+                <label>E-mail:</label><br>
+                <input type="email" id="emailInput" name="email">
+                <div class="error-text" id="emailError"></div>
+            </div>
+
+            <div>
+                <label>Телефон:</label><br>
+                <input type="tel" id="phoneInput" name="phone">
+                <div class="error-text" id="phoneError"></div>
+            </div>
+    
+            <div>
+                <label>Сообщение:</label><br>
+                <textarea id="msgInput" name="message" maxlength="500"></textarea>
+                <div id="charCount" >0 / 500</div>
+                <div class="error-text" id="msgError"></div>
+            </div>
+
+            <div>
+                <label>
+                <input type="checkbox" id="agreeInput" name="agree">
+                Согласен на обработку данных
+                </label>
+                <div class="error-text" id="agreeError"></div>
+            </div>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+</body>
+</html>
